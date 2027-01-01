@@ -1,4 +1,4 @@
-# Un jeu de blocs en Python, étape par étape
+# Tuto YouTube : un jeu comme Minecraft, en Python
 
 Le code de la vidéo de Mr Jalapeños « Comment Minecraft est fabriqué ». Tout est à nous : le code, les textures, les sons et les monstres.
 Projet non officiel, sans lien avec Mojang ni Microsoft.
