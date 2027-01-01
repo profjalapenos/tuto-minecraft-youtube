@@ -1,6 +1,6 @@
 # Tuto YouTube : un jeu comme Minecraft, en Python
 
-Le code de la vidéo de Mr Jalapeños : six étapes, puis le jeu complet.
+Le code de [la vidéo de Mr Jalapeños](https://www.youtube.com/watch?v=Ljk8zCvBiDQ) : six étapes, puis le jeu complet.
 
 ## Lancer le jeu
 
