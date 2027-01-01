@@ -28,6 +28,8 @@ python jeu.py
 
 Sur Ubuntu ou Debian, si la première ligne rate : `sudo apt install python3-venv`.
 
+Tu as déjà [uv](https://docs.astral.sh/uv/) ? Une seule ligne, dans `jeu-complet` : `uv run --python 3.12 --with raylib python jeu.py`
+
 Pour voir une étape de la vidéo, remplace `jeu-complet` par `etape-1`, `etape-2`…
 
 ## Les touches
