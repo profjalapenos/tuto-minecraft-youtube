@@ -1,40 +1,53 @@
 # Tuto YouTube : un jeu comme Minecraft, en Python
 
-Le code de la vidéo de Mr Jalapeños « Comment Minecraft est fabriqué ». Tout est à nous : le code, les textures, les sons et les monstres.
-Projet non officiel, sans lien avec Mojang ni Microsoft.
+Le code de la vidéo de Mr Jalapeños : six étapes, puis le jeu complet.
 
-## Lancer
+## Lancer le jeu
 
-Il faut Python 3.10 ou plus récent, et raylib :
+1. Installe [Python](https://www.python.org/downloads/) 3.10 ou plus. Sur Mac, celui d'origine est trop vieux : `python3 --version` pour vérifier.
+2. Télécharge le projet : bouton vert **Code**, puis **Download ZIP**.
+3. Ouvre un terminal dans le dossier, et tape :
+
+**Windows**
 
 ```
+py -m pip install raylib
+cd jeu-complet
+py jeu.py
+```
+
+**Mac et Linux**
+
+```
+python3 -m venv .venv
+source .venv/bin/activate
 pip install raylib
-```
-
-(Windows : `py -m pip install raylib`. Mac : `python3 -m pip install raylib`.)
-
-Puis, dans le dossier d'une étape ou dans `jeu-complet` :
-
-```
+cd jeu-complet
 python jeu.py
 ```
 
-## Les six étapes
+Sur Ubuntu ou Debian, si la première ligne rate : `sudo apt install python3-venv`.
 
-| Dossier | Ce qu'on ajoute |
+Pour voir une étape de la vidéo, remplace `jeu-complet` par `etape-1`, `etape-2`…
+
+## Les touches
+
+| Touche | Action |
 |---|---|
-| `etape-1` | La fenêtre, et la boucle du jeu |
-| `etape-2` | La classe `Monde` : un dictionnaire de blocs, et une seed |
-| `etape-3` | Ce qu'on voit : seulement les blocs à l'air libre, avec leurs textures |
-| `etape-4` | Toi : les classes `Vivant` et `Joueur`, pour marcher, sauter, tomber |
-| `etape-5` | Creuser et poser |
-| `etape-6` | Les monstres : la classe `Creature`, et le Boumignon |
+| Souris | Regarder |
+| `Z Q S D` (ou `W A S D`) | Marcher |
+| Espace | Sauter |
+| Clic gauche / clic droit | Casser / poser |
+| `E` | L'atelier (jeu complet) |
+| Échap | Quitter |
 
-Souris pour regarder, `Z Q S D` pour marcher, espace pour sauter, clic gauche pour casser, clic droit pour poser, Échap pour quitter.
+## Les étapes
 
-## `jeu-complet`
+1. La fenêtre
+2. Le monde
+3. Ce qu'on voit
+4. Toi
+5. Creuser et poser
+6. Les monstres
 
-Les mêmes idées en plus grand : la lumière, le jour et la nuit, le butin, l'atelier, les bombes, les sons.
-`E` ouvre l'atelier. `dessins.py` refabrique les textures et les sons.
-
-Tu veux ton propre pack ? Change les images de `packs/`.
+Projet non officiel, sans lien avec Mojang ni Microsoft. Le code, les textures, les sons et les monstres sont faits maison.
